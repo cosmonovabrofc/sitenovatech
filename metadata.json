@@ -2,5 +2,5 @@
   "name": "Cosmo Nova Tech | Presença Digital & Tração Comercial Estratégica",
   "description": "Estrutura modular de presença digital, Google Empresa, mídias com edição avançada e tração comercial para pequenas e médias empresas.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
