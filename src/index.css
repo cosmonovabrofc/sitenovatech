@@ -1,561 +1,112 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-
   :root {
-    --brand-gold: #e5b869;
-    --brand-gold-light: #f7df9e;
-    --brand-gold-dark: #b88628;
-    --brand-bg: #0b0c10;
-    --brand-surface: #14171f;
-    --brand-border: rgba(229, 184, 105, 0.2);
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   }
 
-  body {
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
   }
-}
 
-/* ==========================================================================
-   MODO ESCURO (Padrão Inicial Absoluto do Site)
-   Preserva todos os tons escuros, fundos obsidianos, brilhos sutis e gradientes dourados
-   ========================================================================== */
-.theme-neotech {
-  --bg-primary: #07090e;
-  --bg-secondary: #0d121d;
-  --bg-card: rgba(16, 22, 36, 0.85);
-  --border-color: rgba(212, 168, 83, 0.25);
-  --accent-gold: #f3c775;
-  --accent-glow: rgba(243, 199, 117, 0.15);
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-}
-
-.theme-classic {
-  --bg-primary: #120e0b;
-  --bg-secondary: #1c1612;
-  --bg-card: rgba(32, 24, 19, 0.9);
-  --border-color: rgba(205, 155, 80, 0.35);
-  --accent-gold: #dfa851;
-  --accent-glow: rgba(223, 168, 81, 0.18);
-  --text-main: #fcf8f2;
-  --text-muted: #c8b8a6;
-}
-
-.theme-minimal {
-  --bg-primary: #0f1115;
-  --bg-secondary: #181b22;
-  --bg-card: rgba(26, 30, 39, 0.95);
-  --border-color: rgba(148, 163, 184, 0.22);
-  --accent-gold: #e2b15c;
-  --accent-glow: rgba(226, 177, 92, 0.12);
-  --text-main: #ffffff;
-  --text-muted: #a1a1aa;
-}
-
-/* Shimmer and metallic gold gradients (Modo Escuro Padrão) */
-.gold-gradient-text {
-  background: linear-gradient(135deg, #fff2cc 0%, #dfa851 50%, #9e6d1c 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.gold-gradient-bg {
-  background: linear-gradient(135deg, #dfa851 0%, #b88628 100%);
-}
-
-.gold-glow {
-  box-shadow: 0 0 25px rgba(223, 168, 81, 0.22);
-}
-
-.gold-border-gradient {
-  border-image: linear-gradient(to bottom right, #f5d485, #b88628, rgba(184, 134, 40, 0.1)) 1;
-}
-
-/* ==========================================================================
-   1. MODO CLARO (Light Mode - Inversão Limpa e Nítida sem Sombras/Brilhos)
-   ========================================================================== */
-.light-mode {
-  --bg-primary: #f9f9f9;
-  --bg-secondary: #f3f4f6;
-  --bg-card: #ffffff;
-  --border-color: rgba(0, 0, 0, 0.08);
-  --text-main: #1a1a1a;
-  --text-muted: #475569;
-  background-color: #f9f9f9 !important;
-  color: #1a1a1a !important;
-}
-
-/* REMOÇÃO TOTAL DE SOMBRAS DE TEXTO E FILTROS DE BRILHO NO MODO CLARO */
-.light-mode,
-.light-mode * {
-  text-shadow: none !important;
-}
-
-.light-mode header,
-.light-mode header a,
-.light-mode header nav a,
-.light-mode header span,
-.light-mode header button,
-.light-mode h1,
-.light-mode h2,
-.light-mode h3,
-.light-mode h4,
-.light-mode h5,
-.light-mode h6,
-.light-mode p,
-.light-mode span,
-.light-mode a,
-.light-mode label,
-.light-mode button,
-.light-mode li,
-.light-mode strong,
-.light-mode [class*="drop-shadow"],
-.light-mode [class*="gold-gradient-text"] {
-  text-shadow: none !important;
-  filter: none !important;
-  -webkit-filter: none !important;
-}
-
-/* Background elements in Light Mode */
-.light-mode .bg-neutral-950,
-.light-mode .bg-neutral-950\/95,
-.light-mode .bg-neutral-950\/90,
-.light-mode .bg-neutral-950\/80,
-.light-mode .bg-neutral-950\/60 {
-  background-color: #ffffff !important;
-}
-
-.light-mode .bg-neutral-900,
-.light-mode .bg-neutral-900\/90,
-.light-mode .bg-neutral-900\/80,
-.light-mode .bg-neutral-900\/70,
-.light-mode .bg-neutral-900\/60,
-.light-mode .bg-neutral-900\/40 {
-  background-color: #f3f4f6 !important;
-}
-
-.light-mode .bg-neutral-800,
-.light-mode .bg-neutral-800\/80 {
-  background-color: #e5e7eb !important;
-}
-
-/* Gradient backgrounds in Light Mode */
-.light-mode .from-neutral-900,
-.light-mode .from-neutral-950,
-.light-mode .to-neutral-900,
-.light-mode .to-neutral-950,
-.light-mode .via-neutral-950 {
-  --tw-gradient-from: #ffffff !important;
-  --tw-gradient-to: #f8fafc !important;
-  --tw-gradient-stops: var(--tw-gradient-from), #f8fafc, var(--tw-gradient-to) !important;
-}
-
-/* Header in Light Mode */
-.light-mode header {
-  background-color: rgba(255, 255, 255, 0.94) !important;
-  border-bottom-color: rgba(229, 184, 105, 0.35) !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-}
-
-/* Footer in Light Mode */
-.light-mode footer {
-  background-color: #f1f5f9 !important;
-  border-top-color: #e2e8f0 !important;
-  color: #475569 !important;
-}
-
-/* Typography in Light Mode - 100% sólido e sem halos */
-.light-mode h1,
-.light-mode h2,
-.light-mode h3,
-.light-mode h4,
-.light-mode .text-neutral-100,
-.light-mode .text-neutral-200,
-.light-mode .text-white {
-  color: #1a1a1a !important;
-}
-
-.light-mode p,
-.light-mode .text-neutral-300 {
-  color: #334155 !important;
-}
-
-.light-mode .text-neutral-400,
-.light-mode .text-neutral-500 {
-  color: #64748b !important;
-}
-
-/* Borders in Light Mode */
-.light-mode .border-neutral-800,
-.light-mode .border-neutral-800\/80,
-.light-mode .border-neutral-900,
-.light-mode .border-neutral-700 {
-  border-color: rgba(0, 0, 0, 0.08) !important;
-}
-
-/* ==========================================================================
-   CARDS DE DILEMAS / TRAVAS NO MODO CLARO (Contraste 100% Nítido)
-   ========================================================================== */
-/* Card ATIVO / SELECIONADO no Modo Claro */
-.light-mode #dilemas .dilemma-active,
-.light-mode #dilemas button.dilemma-active,
-.light-mode #dilemas button[class*="border-amber-400"] {
-  background: #fef3c7 !important; /* Dourado suave/âmbar claro */
-  border-color: #d97706 !important; /* Borda âmbar nítida */
-  box-shadow: 0 4px 16px rgba(217, 119, 6, 0.18) !important;
-}
-
-.light-mode #dilemas .dilemma-active h3,
-.light-mode #dilemas .dilemma-active .dilemma-card-title,
-.light-mode #dilemas .dilemma-active [class*="text-amber-200"],
-.light-mode #dilemas button.dilemma-active h3,
-.light-mode #dilemas button[class*="border-amber-400"] h3,
-.light-mode #dilemas button[class*="border-amber-400"] [class*="text-amber-200"] {
-  color: #1a1a1a !important; /* Grafite escuro / preto com leitura perfeita */
-  font-weight: 700 !important;
-  text-shadow: none !important;
-  filter: none !important;
-  -webkit-filter: none !important;
-}
-
-/* Cards NÃO selecionados (Inativos) no Modo Claro */
-.light-mode #dilemas .dilemma-inactive,
-.light-mode #dilemas button.dilemma-inactive,
-.light-mode #dilemas button:not(.dilemma-active):not([class*="from-amber-500"]) {
-  background-color: #ffffff !important;
-  border-color: rgba(0, 0, 0, 0.08) !important;
-}
-
-.light-mode #dilemas .dilemma-inactive h3,
-.light-mode #dilemas .dilemma-inactive .dilemma-card-title,
-.light-mode #dilemas button.dilemma-inactive h3,
-.light-mode #dilemas button:not(.dilemma-active):not([class*="from-amber-500"]) h3 {
-  color: #1a1a1a !important;
-  font-weight: 600 !important;
-  text-shadow: none !important;
-  filter: none !important;
-  -webkit-filter: none !important;
-}
-
-/* Substituir sombras de glow amarelo por sombras sutis e nítidas nos cards */
-.light-mode [class*="shadow-[0_0_"],
-.light-mode .gold-glow {
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05) !important;
-}
-
-/* Form inputs & select in Light Mode */
-.light-mode input,
-.light-mode select,
-.light-mode textarea {
-  background-color: #ffffff !important;
-  border-color: #cbd5e1 !important;
-  color: #1a1a1a !important;
-}
-
-.light-mode input::placeholder,
-.light-mode textarea::placeholder {
-  color: #94a3b8 !important;
-}
-
-/* PRESERVE BRAND DETAILS: Orange CTA Button stays vibrant with dark text */
-.light-mode button.bg-gradient-to-r,
-.light-mode [class*="from-amber-500"],
-.light-mode .bg-amber-500 {
-  color: #0a0a0a !important;
-}
-
-/* PRESERVE BRAND DETAILS: Google Profile Button stays dark & crisp */
-.light-mode a[href*="share.google"],
-.light-mode a[title="Acessar Perfil Oficial no Google"],
-.light-mode a[title="Ver Perfil Oficial no Google"] {
-  background-color: #171717 !important;
-  color: #ffffff !important;
-  border-color: rgba(245, 158, 11, 0.45) !important;
-}
-
-.light-mode a[href*="share.google"] span,
-.light-mode a[title="Acessar Perfil Oficial no Google"] span {
-  color: #ffffff !important;
-}
-
-/* PRESERVE BRAND DETAILS: Golden Gradient Text in Light Mode (Sem drop-shadow) */
-.light-mode .gold-gradient-text {
-  background: linear-gradient(135deg, #a66a00 0%, #b88628 50%, #784905 100%) !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
-}
-
-.light-mode .text-amber-400,
-.light-mode .text-amber-300,
-.light-mode .text-amber-200 {
-  color: #b87814 !important;
-}
-
-/* ==========================================================================
-   MENU MOBILE / TABLET NO MODO CLARO (Hover e Toque 100% Nítidos)
-   ========================================================================== */
-.light-mode header [class*="slide-in-from-top"] {
-  background-color: #ffffff !important;
-  border-top-color: rgba(0, 0, 0, 0.08) !important;
-}
-
-.light-mode .mobile-nav-link {
-  color: #1a1a1a !important;
-  background-color: transparent !important;
-  font-weight: 600 !important;
-}
-
-.light-mode .mobile-nav-link:hover,
-.light-mode .mobile-nav-link:active,
-.light-mode .mobile-nav-link:focus {
-  background-color: #1a1a1a !important;
-  color: #ffffff !important;
-}
-
-/* ==========================================================================
-   2. REGRAS DE ACESSIBILIDADE E LEGIBILIDADE (20px & 18px com line-height 1.35)
-   ========================================================================== */
-
-/* 1. Tamanho de 20px (Títulos Internos, Passos e Itens Principais) */
-.dilemma-card-title,
-.dilemma-option-card h3,
-#diagnostico-resultado h4,
-#simulador .font-mono.uppercase.tracking-wider,
-#simulador .font-mono.uppercase.tracking-wider span,
-#simulador [data-pt*="Escolha o Pacote"],
-#simulador [data-pt*="Deseja Adicionar"],
-#simulador button span.font-bold,
-#simulador button [class*="Cinzel"],
-#simulador-resumo h3,
-#simulador-resumo .space-y-2 .flex span,
-#simulador-resumo .space-y-2 div span,
-#simulador-resumo .pt-3 span.text-sm.font-bold,
-#simulador-resumo .space-y-3 .text-xs,
-.perfil-autoridade-nome {
-  font-size: 20px !important;
-  line-height: 1.35 !important;
-}
-
-/* 2. Tamanho de 18px (Textos Descritivos Longos e Parágrafos de Apoio) */
-.dilemma-option-card p,
-#diagnostico-resultado p,
-#diagnostico-resultado .text-neutral-200,
-#diagnostico-resultado .text-neutral-300,
-#diagnostico-resultado .strategic-action,
-#simulador button p,
-#simulador .text-center p,
-#simulador p[data-pt*="Nada de propostas"],
-#simulador .text-emerald-400,
-#simulador-resumo .text-emerald-400,
-#simulador-resumo .text-emerald-400 span,
-#simulador [data-pt*="- R$ 25,00"],
-#simulador .text-neutral-400,
-.perfil-autoridade-cargo,
-.perfil-autoridade-desc {
-  font-size: 18px !important;
-  line-height: 1.35 !important;
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: #090a0f;
-}
-::-webkit-scrollbar-thumb {
-  background: #2a2d39;
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #b88628;
-}
-
-/* ==========================================================================
-   3. COMPONENTE COLAPSÁVEL DE PACOTES (Desktop >= 1024px)
-   ========================================================================== */
-@media (min-width: 1024px) {
-  .package-features-toggle {
-    display: none !important;
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
   }
-  .package-features-list {
-    display: block !important;
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
   }
 }
 
-/* ==========================================================================
-   4. PERFIL DE AUTORIDADE (Erick Lysander)
-   ========================================================================== */
-.perfil-autoridade-card {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  padding: 24px;
-  border-radius: 24px;
-  background-color: #0b0f19;
-  border: 1px solid rgba(229, 184, 105, 0.3);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-  transition: all 0.3s ease;
+/* Subtle cosmic hero radial glow */
+.hero-glow-dark {
+  background:
+    radial-gradient(60% 45% at 50% 0%, rgba(245, 158, 11, 0.11) 0%, rgba(245, 158, 11, 0.02) 55%, transparent 100%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
 }
 
-/* Modo Claro: caixa branca com borda azulada suave */
-.light-mode .perfil-autoridade-card {
-  background-color: #ffffff !important;
-  border: 1px solid rgba(59, 130, 246, 0.25) !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+.hero-glow-light {
+  background:
+    radial-gradient(60% 45% at 50% 0%, rgba(245, 158, 11, 0.08) 0%, rgba(245, 158, 11, 0.01) 55%, transparent 100%),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
 }
 
-/* Imagem com proporção 3:4 */
-.perfil-autoridade-img {
-  width: 300px;
-  height: 400px;
-  object-fit: cover;
-  border-radius: 12px;
-  display: block;
-}
-
-/* Tipografia */
-.perfil-autoridade-nome {
-  font-size: 20px !important;
-  font-weight: 800;
-  line-height: 1.35 !important;
-  color: #f8fafc;
-}
-
-.light-mode .perfil-autoridade-nome {
-  color: #1a1a1a !important;
-}
-
-.perfil-autoridade-cargo {
-  font-size: 18px !important;
-  line-height: 1.35 !important;
-  font-weight: 700;
-  color: #dfa851;
-  letter-spacing: 0.01em;
-}
-
-.light-mode .perfil-autoridade-cargo {
-  color: #b87814 !important;
-}
-
-.perfil-autoridade-desc {
-  font-size: 18px !important;
-  line-height: 1.35 !important;
-  color: #cbd5e1;
-  max-width: 520px;
-}
-
-.light-mode .perfil-autoridade-desc {
-  color: #334155 !important;
-}
-
-/* Link de Contato Comercial WhatsApp na Paleta Premium Cosmo Nova Tech */
-.contato-link-whatsapp {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px 24px;
-  border-radius: 12px;
-  font-weight: 700;
-  font-size: 14px;
-  text-decoration: none;
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-  color: #0a0a0a !important;
-  border: 1px solid rgba(245, 158, 11, 0.5);
-  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
-  transition: all 0.2s ease;
+/* Custom Range Slider matching the PDF Referral Simulator */
+input[type="range"].cosmo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
   cursor: pointer;
 }
 
-.contato-link-whatsapp:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
-  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
-}
-
-/* Responsividade Tablet e Mobile (< 1024px) */
-@media (max-width: 1023.98px) {
-  .perfil-autoridade-card {
-    flex-direction: column !important;
-    text-align: center !important;
-    padding: 24px !important;
-    gap: 24px !important;
-  }
-
-  .perfil-autoridade-col-info {
-    align-items: center !important;
-    text-align: center !important;
-  }
-
-  .perfil-autoridade-desc {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .perfil-autoridade-img {
-    width: 300px;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 12px;
-  }
-}
-
-/* Responsividade Mobile (< 768px) */
-@media (max-width: 767.98px) {
-  .perfil-autoridade-img {
-    width: 100% !important;
-    max-width: 260px !important;
-    height: 340px !important;
-    object-fit: cover !important;
-  }
-}
-
-/* ==========================================================================
-   5. SELETOR DE IDIOMAS (PT | EN | ES)
-   ========================================================================== */
-.language-selector-desktop {
-  display: flex !important;
-  gap: 8px !important;
-  align-items: center !important;
-  font-size: 13px !important;
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
-}
-
-.language-selector-mobile {
-  display: flex !important;
-  gap: 12px !important;
-  align-items: center !important;
-  justify-content: center !important;
-  font-size: 15px !important;
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
-}
-
-.active-lang {
-  font-weight: 800 !important;
-  color: #f59e0b !important;
-}
-
-.light-mode .active-lang {
-  color: #b87814 !important;
-}
-
-.lang-btn {
-  background: transparent;
-  border: none;
-  padding: 2px 4px;
+input[type="range"].cosmo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #F59E0B;
+  border: 3px solid #0B0B0F;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.45);
   cursor: pointer;
-  transition: color 0.15s ease, transform 0.15s ease;
+  transition: transform 0.15s ease;
 }
 
-.lang-btn:hover {
-  color: #ffffff;
+html:not(.dark) input[type="range"].cosmo-slider::-webkit-slider-thumb {
+  border-color: #FFFFFF;
 }
 
-.light-mode .lang-btn:hover {
-  color: #000000;
+input[type="range"].cosmo-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].cosmo-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #F59E0B;
+  border: 3px solid #0B0B0F;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.45);
+  cursor: pointer;
+}
+
+html:not(.dark) input[type="range"].cosmo-slider::-moz-range-thumb {
+  border-color: #FFFFFF;
+}
+
+/* Subtle fade-in for dynamic tab/panel switches */
+@keyframes cosmoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel {
+  animation: cosmoFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-panel {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }

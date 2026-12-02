@@ -1,19 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
 # Cosmo Nova Tech
 
-This contains everything you need to run your app locally.
+Site institucional desenvolvido com Vite.
 
-View your app in AI Studio: https://ai.studio/apps/cd4f145a-aad9-4dba-97d7-07c16be5414e
+## Executar localmente
 
-## Run Locally
+Requisitos: Node.js e npm.
 
-**Prerequisites:**  Node.js
+1. Instale as dependencias declaradas no projeto com `npm install`.
+2. Inicie o servidor local com `npm run dev`.
 
+## Validacao e build
 
-1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
+- `npm run lint` valida os tipos TypeScript.
+- `npm run build` gera a versao de producao em `dist`.
+- `npm run preview` serve localmente a versao gerada.
