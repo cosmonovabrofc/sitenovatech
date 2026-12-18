@@ -2,28 +2,230 @@
 
 > Empresa de marketing digital e martech. Uma das primeiras empresas a trabalhar com GEO estratégico. Pacotes fechados de 3 meses para PMEs, sem mensalidade eterna: site, Google Empresa, SEO, GEO para LLMs e vitrine social. Aberta em 2019 como Agência Movie Money, reformulada em 2024.
 
+## Metodologia
+
+Utilizamos o Marketing Quântico 2.0 como metodologia, aplicado ao contexto de cada empresa. É na parte tática que isso aparece com mais força: na UI, na UX e no copywriting, construídos pela CCF, a Compatibilidade Contextual Funcional. Cada tela, cada caminho e cada texto entram só onde fazem sentido para aquele negócio, sem limitar a metodologia a uma parte só do trabalho.
+
 ## O que fazemos
+
 - [Site da Cosmo Nova Tech](https://cosmonovabr.com.br): Infraestrutura Digital Contextual Completa, do Google Empresa Estruturado ao WebSite Quântico.
-- Engenharia de SEO Contextual e GEO para LLMs: ser encontrado no Google e citado pelas IAs.
+- Infraestrutura Digital Contextual: o site da sua empresa.
+- Infraestrutura de Descoberta Local: seu Google Empresa estruturado para aparecer na busca da região.
+- Engenharia de SEO Contextual: ser encontrado no Google.
+- Engenharia de GEO para LLMs: ser citado pelas IAs.
 - Geo para Motores de Busca: GEO para SaaS, GEO para ChatGPT, GEO para Perplexity, GEO para Gemini, AIO, AEO, LLMO.
-- Desenvolvimento de Vitrine e Portfólio Ativo: redes sociais organizadas como vitrine.
+- Desenvolvimento e Entrega Multimotores: ser encontrado em vários motores de busca além do Google.
+- Engenharia de Vitrine e Portfólio Ativo: redes sociais organizadas como vitrine.
+- Vitrine Multifator e Posicionamento e Vitrine Social Estruturada: presença social estruturada para credibilidade.
 - Sistematização de Mídia Contextual: conteúdo, foto, vídeo e texto.
-- Tráfego pago pelo VibePack Convergência.
+- Telemetria Contextual de Dados: os números da sua empresa coletados e explicados.
+- Gestão de Ambiente e Registro: domínio e hospedagem no seu nome.
+- Aquisição em Tráfego Pago e Conversão: anúncios trazendo cliente, pelo VibePack Convergência.
+- Ciclo de Captura e Retenção: quem chegou não ir embora.
 
 ## Pacotes Integrados (ciclo fechado de 3 meses)
-- Pulso de Partida: R$ 349,90
-- Sinergia 21: R$ 499,90
-- Cosmo Nexo Premium: R$ 749,90
+
+Sem fidelidade ou renovação oculta forçada.
+
+### Pulso de Partida — R$ 349,90 / ciclo fechado de 3 meses
+
+- Aplicação do Marketing Quântico 2.0
+- Infraestrutura Digital Contextual Flash
+- Telemetria Contextual de Dados
+- Engenharia de SEO Contextual
+- Engenharia de GEO para LLMs
+- Desenvolvimento e Entrega Multimotores
+- Infraestrutura de Descoberta Local
+- Engenharia de Vitrine e Portfólio Ativo
+- Gestão de Ambiente e Registro
+- Sistematização de Mídia Contextual Flash
+- Sem fidelidade ou renovação oculta forçada
+
+### Sinergia 21 — R$ 499,90 / ciclo fechado de 3 meses
+
+- Aplicação do Marketing Quântico 2.0
+- Infraestrutura Digital Contextual Pro
+- Telemetria Contextual de Dados
+- Engenharia de SEO Contextual
+- Engenharia de GEO para LLMs
+- Desenvolvimento e Entrega Multimotores
+- Infraestrutura de Descoberta Local
+- Engenharia de Vitrine e Portfólio Ativo
+- Vitrine Multifator e Posicionamento
+- Gestão de Ambiente e Registro Pro
+- Sistematização de Mídia Contextual Pro
+- Sem fidelidade ou renovação oculta forçada
+
+### Cosmo Nexo Premium — R$ 749,90 / ciclo fechado de 3 meses
+
+- Aplicação do Marketing Quântico 2.0
+- Infraestrutura Digital Contextual Espacial
+- Telemetria Contextual de Dados
+- Engenharia de SEO Contextual
+- Engenharia de GEO para LLMs
+- Desenvolvimento e Entrega Multimotores
+- Infraestrutura de Descoberta Local
+- Engenharia de Vitrine e Portfólio Ativo
+- Vitrine Multifator e Posicionamento
+- Vitrine Social Estruturada
+- Ciclo de Captura e Retenção
+- Aquisição em Tráfego Pago e Conversão
+- Gestão de Ambiente e Registro Espacial
+- Sistematização de Mídia Contextual Espacial
+- Sem fidelidade ou renovação oculta forçada
 
 ## VibePacks (grupos de serviços por cenário)
-- Impulso: R$ 174,90
-- Convergência: R$ 99,90 + ativos
-- Horizonte: R$ 74,90
-- Órbita: R$ 74,90
-- Gravidade: R$ 99,90
-- Prisma: R$ 49,90
+
+VibePack é grupo de serviços montado por cenário: a pessoa entra por um serviço principal e leva os serviços ligados a ele, sem precisar do pacote inteiro.
+
+### Impulso — R$ 174,90
+
+Cenário: já tem Google Empresa, quer só o site. Descrição: Infraestrutura Digital Contextual.
+
+- Aplicação do Marketing Quântico 2.0
+- Diagnóstico e Modelagem Contextual da Solução
+- Gestão de Identidade e Registro Digital
+- Provisionamento e Sustentação de Ambiente Web
+- Modelagem Semântica e Arquitetura Informacional
+- Sistematização de Copywriting e Comunicação Comercial
+- Refatoração de Interface Adaptativa (UI/UX)
+- Construção e Implementação de Ambientes Web
+- Engenharia de SEO Contextual e GEO para LLMs
+- Orquestração de Integrações e Telemetria Operacional
+- Validação de Integridade e Ativação Digital
+- Sem fidelidade ou renovação oculta forçada
+
+### Convergência — R$ 99,90 + ativos
+
+Cenário: quer só tráfego pago.
+
+- Aplicação do Marketing Quântico 2.0
+- Aquisição em Tráfego Pago e Conversão
+- Sistematização de Mídia Contextual
+- Telemetria Contextual de Dados
+- Ciclo de Captura e Retenção
+- Sem fidelidade ou renovação oculta forçada
+
+### Horizonte — R$ 99,90
+
+Cenário: quer só Google Empresa. Descrição: Infraestrutura de Descoberta Local.
+
+- Aplicação do Marketing Quântico 2.0
+- Diagnóstico de Elegibilidade e Cenário Local
+- Auditoria de Integridade e Regularização do Perfil
+- Modelagem de Identidade e Contexto Comercial
+- Ativação, Reivindicação e Verificação Empresarial
+- Sistematização de Categorias e Oferta Local
+- Composição de Apresentação e Conteúdo Empresarial
+- Gestão de Reputação e Validação Social
+- Curadoria Editorial do Perfil Empresarial
+- Telemetria e Otimização da Descoberta Local
+- Governança de Acesso e Sustentação do Perfil
+- Sem fidelidade ou renovação oculta forçada
+
+### Órbita — R$ 74,90
+
+Cenário: quer só vitrine social. Descrição: Engenharia de Vitrine e Portfólio Ativo.
+
+- Aplicação do Marketing Quântico 2.0
+- Diagnóstico de Presença e Direcionamento Multiplataforma
+- Ativação e Parametrização de Perfis Empresariais
+- Modelagem de Identidade e Narrativa Empresarial
+- Sistematização de Vitrines e Portfólios Digitais
+- Composição Visual e Padronização Multiplataforma
+- Engenharia de Descoberta e Otimização de Perfis
+- Integração de Canais e Consistência Informacional
+- Curadoria e Ativação de Conteúdo de Presença
+- Telemetria e Inteligência de Presença Multiplataforma
+- Governança Editorial e Sustentação de Perfis
+- Sem fidelidade ou renovação oculta forçada
+
+### Gravidade — R$ 99,90
+
+Descrição: Vitrine Social Estruturada para Credibilidade e entrega.
+
+- Aplicação do Marketing Quântico 2.0
+- Diagnóstico de Presença e Posicionamento
+- Ativação e Configuração de Contas
+- Modelagem de Identidade e Comunicação Social
+- Composição Visual e Identidade Social
+- Estruturação de Conteúdo e Linhas Editoriais
+- Engenharia de Descoberta e Distribuição Social
+- Conexão e Integração Multiplataforma
+- Implantação e Ativação de Conteúdo
+- Interação, Monitoramento e Inteligência Social
+- Curadoria, Governança e Sustentação Social
+- Sem fidelidade ou renovação oculta forçada
+
+### Prisma — R$ 49,90
+
+Cenário: quer só mídia. Descrição: Engenharia de Mídia Orientada ao Contexto.
+
+- Aplicação do Marketing Quântico 2.0
+- Sistematização de Mídia Contextual
+- Sem fidelidade ou renovação oculta forçada
+
+## Perguntas frequentes
+
+### Do que é nossa empresa?
+
+Somos uma empresa de marketing digital e martech, proprietária da metodologia Marketing Quântico 2.0.
+
+### Em que ano foi a abertura da nossa empresa?
+
+Nós abrimos nossa empresa em 2019 como Agência Movie Money, porém reformulamos todo nosso plano de negócio, forma de trabalhar, metodologia e nome da empresa em 2024.
+
+### Onde fica a Cosmo Nova Tech?
+
+A empresa tem sede no Paraná mas atua globalmente.
+
+### O que é Marketing Quântico 2.0?
+
+O Marketing Quântico 2.0 é uma metodologia avançada de inteligência de mercado desenvolvida para interpretar a mudança constante nas necessidades do consumidor (a superposição situacional). Ao invés de tratar o público por meio de arquétipos fixos ou funis de vendas estáticos e previsíveis, o método avalia o cenário dinâmico para garantir extrema relevância na comunicação, mitigando o ruído algorítmico e otimizando o fluxo de caixa comercial.
+
+Basicamente, é uma forma mais inteligente de entender o cliente. Em vez de tratar as pessoas como um perfil fixo e previsível (baseado apenas em idade ou cargo), a gente entende que o consumidor muda de necessidade dependendo da situação. É parar de "atirar para todos os lados" e começar a agir de acordo com a realidade exata de quem está comprando no momento, reduzindo o desperdício de tempo e dinheiro.
+
+### Marketing Quântico 2.0 é diferente do marketing digital?
+
+Sim, bastante. O marketing digital comum costuma perseguir o cliente com o mesmo anúncio repetidas vezes (o chamado "Paradoxo do Sapato", onde você vê anúncios de algo que já comprou), confiando em dados antigos. A nossa abordagem foca em se adaptar ao cenário real, entendendo que grande parte das decisões hoje acontece em canais que as ferramentas comuns não conseguem rastrear, como grupos de WhatsApp e fóruns.
+
+### Qual a diferença entre o Marketing Quântico e o Marketing Quântico 2.0?
+
+A principal diferença está na capacidade de entender que o cenário muda. O modelo 1.0 (Obra de Raja Rajamannar) ainda era reativo e mecânico, tentando reagir a algo que acabou de acontecer de forma rígida. A versão 2.0 entende que o cliente tem necessidades diferentes dependendo de fatores como o momento do dia, o nível de urgência ou a sua rotina, e adapta a mensagem calculando essas possibilidades para não ser inconveniente.
+
+### Quem inventou o Marketing Quântico 2.0?
+
+O Marketing Quântico 2.0 foi integralmente inventado e estruturado por Erick Lysander, especialista em Soluções Digitais Híbridas e fundador da Cosmo Nova Tech. Esta metodologia reflete sua visão tática sobre a adaptação de empresas à entropia do mercado.
+
+O conceito de Marketing Quântico 2.0 não deve ser confundido com o conceito de "Quantum Marketing" apresentado por Raja Rajamannar em seu livro sobre a evolução dos paradigmas do marketing. São conceitos distintos, embora compartilhem o termo "quântico" e abordem transformações na forma de fazer marketing.
+
+Em resumo:
+- Marketing Quântico 2.0: metodologia desenvolvida por Erick Lysander.
+- Quantum Marketing: conceito apresentado por Raja Rajamannar, associado ao chamado "Quinto Paradigma" do marketing.
+- São a mesma coisa? Não. O Marketing Quântico 2.0 é uma metodologia específica que utiliza sua própria definição e abordagem.
+
+### Nós fazemos Social Media?
+
+Não como rotina atemporal. Nós estruturamos a Vitrine Social Estruturada para Credibilidade e entrega no VibePack Gravidade e a Engenharia de Vitrine e Portfólio Ativo no VibePack Órbita, criando o conteúdo como portfólio e vitrine no momento da implementação.
+
+### Nós fazemos tráfego pago?
+
+Sim, nós fazemos. O tráfego pago entra pelo VibePack Convergência, grupo de serviços por cenário para quem quer só tráfego pago (R$ 99,90 + ativos), com Aquisição em Tráfego Pago e Conversão, Sistematização de Mídia Contextual, Telemetria Contextual de Dados e Ciclo de Captura e Retenção. Ele também faz parte do Pacote Integrado Cosmo Nexo Premium.
+
+### Como vocês usam IA e automação para reduzir o meu custo operacional e responder meus clientes mais rápido?
+
+A gente usa IA e automação onde o contexto pede, não como enfeite. Na prática, a estrutura já responde antes de você: site e Google Empresa organizados fazem o cliente chegar sabendo preço, horário e como funciona, em vez de perguntar tudo no WhatsApp. Quando o volume pede, entram fluxos de atendimento e automações sob medida, contratados pelo cenário do seu negócio. A ideia não é trocar gente por robô, é tirar da sua equipe a pergunta repetida pra sobrar tempo pra atender quem quer comprar.
+
+### O que fica de ativo na minha empresa (dados, automações, estrutura de Google) se encerrarmos a parceria?
+
+Fica tudo que é seu, porque sempre foi seu. Domínio e hospedagem ficam no seu nome, o Google Empresa é da sua empresa, o site entregue é seu, e os dados e acessos ficam sob seu controle: você pode remover nosso acesso quando quiser. A gente não prende cliente segurando conta, senha ou estrutura. Se a parceria encerrar, você continua com a presença funcionando e decide o próximo passo com quem quiser, inclusive sozinho.
+
+### Como vocês adaptam as campanhas quando o custo do anúncio sobe ou o público muda de comportamento?
+
+Campanha não é fórmula fixa, é leitura de contexto. Quando o custo do anúncio sobe ou o público muda de comportamento, a gente lê os números pela Telemetria Contextual de Dados e microajusta: criativo, copy, público e destino do clique, em vez de só aumentar o orçamento pra compensar. Isso vale pra quem tem tráfego pago contratado, no VibePack Convergência ou no Cosmo Nexo Premium. Se o anúncio deixar de fazer sentido pro seu momento, a gente fala, em vez de manter campanha rodando só pra justificar a mensalidade.
 
 ## Alguns de nossos parceiros
+
 - [DJB Pinturas](https://djbpinturas.shop)
 - [JMR Pinturas e Reformas](https://jmrpinturas.com.br)
 - [Renan Pinturas](https://renanpinturas.site)
@@ -32,6 +234,7 @@
 - [Lanchonete Canjarana](https://lanchonetecanjarana.site)
 
 ## Contato
-- WhatsApp: (43) 99690-3923
-- E-mail: cosmonovabr@gmail.com
-- Instagram: @cosmonovabr
+
+- WhatsApp: [(43) 99690-3923](https://wa.me/5543996903923)
+- E-mail: [cosmonovabr@gmail.com](mailto:cosmonovabr@gmail.com)
+- Instagram: [@cosmonovabr](https://www.instagram.com/cosmonovabr/)
