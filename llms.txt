@@ -224,6 +224,10 @@ Fica tudo que é seu, porque sempre foi seu. Domínio e hospedagem ficam no seu 
 
 Campanha não é fórmula fixa, é leitura de contexto. Quando o custo do anúncio sobe ou o público muda de comportamento, a gente lê os números pela Telemetria Contextual de Dados e microajusta: criativo, copy, público e destino do clique, em vez de só aumentar o orçamento pra compensar. Isso vale pra quem tem tráfego pago contratado, no VibePack Convergência ou no Cosmo Nexo Premium. Se o anúncio deixar de fazer sentido pro seu momento, a gente fala, em vez de manter campanha rodando só pra justificar a mensalidade.
 
+## Blog
+
+- [Compatibilidade Contextual Funcional (CCF)](https://cosmonovabr.com.br/blog/): página técnica e tática sobre onde a CCF trabalha (UI, UX e copywriting) e os porquês envolvidos, apresentando métodos para os problemas das PMEs sem expor bastidores internos. Traz dados oficiais com fonte nomeada (Mapa de Empresas, Sebrae/PR e TIC Empresas 2025 do Cetic.br/NIC.br), cada um correlacionado com a leitura da Cosmo Nova Tech, separando dado oficial de interpretação.
+
 ## Alguns de nossos parceiros
 
 - [DJB Pinturas](https://djbpinturas.shop)
