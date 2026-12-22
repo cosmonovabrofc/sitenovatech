@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(){var d=document.documentElement;try{var p=JSON.parse(localStorage.getItem("cosmo-pref-v1")||"{}");if(p.theme==="dark")d.classList.add("dark");if(p.lang==="en"||p.lang==="es"){d.lang=p.lang;d.dataset.lang=p.lang;}}catch(e){}})();</script>
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/png" href="../assets/logomarca-cosmo-nova-tech-simbolo.png" />
     <link rel="apple-touch-icon" href="../assets/logomarca-cosmo-nova-tech-simbolo.png" />
@@ -107,6 +108,14 @@
         background: var(--panel); color: var(--ink-soft); cursor: pointer;
       }
       #blog-view .blog-theme:hover { border-color: var(--accent-dim); color: var(--ink-strong); }
+      /* Ícone do botão de tema com CSS próprio do blog: tamanho e
+         alternância sol/lua não dependem do CSS da página principal
+         (no pacote final, o blog vira página própria). */
+      #blog-view .blog-theme .icon-sun,
+      #blog-view .blog-theme .icon-moon { line-height: 0; }
+      #blog-view .blog-theme svg { width: 1rem; height: 1rem; display: block; }
+      html.dark #blog-view .blog-theme .icon-moon,
+      html:not(.dark) #blog-view .blog-theme .icon-sun { display: none; }
       #blog-view .blog-lang button:focus-visible,
       #blog-view .blog-theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
       @media (max-width: 760px) {
@@ -744,7 +753,7 @@
       #app > footer .brand-logo { height: 168px; }
       /* Tema escuro: mesma logomarca, só as letras em branco */
       html.dark #app .brand-logo {
-        content: url("assets/logomarca-cosmo-nova-tech-escuro.png");
+        content: url("../assets/logomarca-cosmo-nova-tech-escuro.png");
       }
 
       /* Botão flutuante do Instagram: adesivo rosa */
@@ -801,7 +810,8 @@
       #blog-view .blog-lang button { border-radius: 4px; }
       #blog-view .blog-lang button[aria-pressed="true"] { background: var(--yellow); color: var(--ink); }
       #blog-view .progress { background: var(--pink); height: 4px; }
-      #blog-view h1 { color: #ffffff; text-shadow: 2.5px 2.5px 0 #000000; }
+      #blog-view h1 { color: var(--ink-strong); text-shadow: 2.5px 2.5px 0 var(--pink); }
+      html.dark #blog-view h1 { color: #ffffff; text-shadow: 2.5px 2.5px 0 #000000; }
       #blog-view .doc-head { border-bottom: 2.5px solid var(--line); }
       #blog-view .abstract, #blog-view .card, #blog-view figure {
         border: 2px solid var(--line); border-radius: 6px;
@@ -1383,6 +1393,9 @@
       // Este JS só alterna idioma/tema e a barra de progresso.
       (function () {
         var view = document.getElementById("blog-view");
+        var KEY = "cosmo-pref-v1";
+        function readPref() { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } }
+        function savePref(patch) { var p = readPref(); for (var k in patch) p[k] = patch[k]; try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
         var chrome = {
           pt: { back: "Voltar para a página principal", backShort: "Voltar", home: "Página principal", footer: "Cosmo Nova Tech — Marketing Digital e Martech", aria: "Blog — Compatibilidade Contextual Funcional", langGroup: "Idioma", theme: "Alternar tema claro/escuro" },
           en: { back: "Back to the main page", backShort: "Back", home: "Main page", footer: "Cosmo Nova Tech — Digital Marketing and Martech", aria: "Blog — Contextual Functional Compatibility", langGroup: "Language", theme: "Toggle light/dark theme" },
@@ -1411,9 +1424,10 @@
         }
         document.addEventListener("click", function (event) {
           var langBtn = event.target.closest("[data-blog-lang]");
-          if (langBtn) { apply(langBtn.getAttribute("data-blog-lang")); return; }
+          if (langBtn) { var chosen = langBtn.getAttribute("data-blog-lang"); savePref({ lang: chosen }); apply(chosen); return; }
           if (event.target.closest("[data-blog-theme]")) {
             var dark = document.documentElement.classList.toggle("dark");
+            savePref({ theme: dark ? "dark" : "light" });
             event.target.closest("[data-blog-theme]").setAttribute("aria-pressed", String(dark));
           }
         });
@@ -1424,7 +1438,11 @@
         }
         window.addEventListener("scroll", progress, { passive: true });
         progress();
-        apply("pt");
+        var pref = readPref();
+        if (pref.theme === "dark") document.documentElement.classList.add("dark");
+        apply(["pt", "en", "es"].indexOf(pref.lang) >= 0 ? pref.lang : "pt");
+        var themeBtn0 = view.querySelector("[data-blog-theme]");
+        if (themeBtn0) themeBtn0.setAttribute("aria-pressed", String(document.documentElement.classList.contains("dark")));
       })();
     </script>
   </body>
