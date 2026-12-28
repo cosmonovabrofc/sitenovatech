@@ -5078,7 +5078,7 @@
           <a href="#pacotes" data-scroll="#pacotes" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Pacotes Integrados</a>
           <a href="#blog-view" data-open-blog class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Blog</a>
           <a href="/em-contexto/" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Em contexto</a>
-          <a href="/em-contexto/#meu-contexto-view" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Meu Contexto</a>
+          <a href="/em-contexto/" data-open-meu-page class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Meu Contexto</a>
           <a href="#contato" data-scroll="#contato" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Contato</a>
         </nav>
 
@@ -9994,7 +9994,7 @@
           <a href="#pacotes" data-scroll="#pacotes" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.packages)}</a>
           <a href="#blog-view" data-open-blog class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.blog)}</a>
           <a href="/em-contexto/" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.context)}</a>
-          <a href="/em-contexto/#meu-contexto-view" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.myContext)}</a>
+          <a href="/em-contexto/" data-open-meu-page class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.myContext)}</a>
           <a href="#contato" data-scroll="#contato" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.contact)}</a>
         </nav>
 
@@ -13641,9 +13641,15 @@ if (cosmoApp && cosmoApp.children && cosmoApp.children.length) D(); else E();
         reorderTail();
         syncThemeAndLang();
 
-        // Chegou direto pelo link: abre a vista pedida.
-        if (window.location.hash === "#em-contexto-view") openView(view, null);
-        if (window.location.hash === "#meu-contexto-view") openView(meuView, null);
+        // Links antigos com âncora: Em contexto e Meu Contexto moram
+        // na página /em-contexto/, sem âncora no endereço.
+        if (window.location.hash === "#em-contexto-view" || window.location.hash === "#meu-contexto-view") {
+          try {
+            if (window.location.hash === "#meu-contexto-view") sessionStorage.setItem("cosmo-contexto-abrir", "meu");
+            else sessionStorage.removeItem("cosmo-contexto-abrir");
+          } catch (e) {}
+          window.location.replace("/em-contexto/");
+        }
       })();
     </script>
     <script>
@@ -14819,6 +14825,16 @@ if (cosmoApp && cosmoApp.children && cosmoApp.children.length) D(); else E();
           window.visualViewport.addEventListener("scroll", place);
         }
       })();
+    </script>
+    <script>
+      // "Meu Contexto" da home abre a página /em-contexto/ já nos
+      // guardados, sem âncora nem query no endereço: a intenção vai
+      // em sessionStorage e a página lê e limpa ao abrir.
+      document.addEventListener("click", function (event) {
+        var link = event.target.closest("[data-open-meu-page]");
+        if (!link) return;
+        try { sessionStorage.setItem("cosmo-contexto-abrir", "meu"); } catch (e) {}
+      });
     </script>
   </body>
 </html>
