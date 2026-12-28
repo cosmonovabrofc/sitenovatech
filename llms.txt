@@ -1,6 +1,6 @@
 # Cosmo Nova Tech
 
-> Empresa paranaense de Marketing Digital e Martech, com atuação global e foco no Sul (PR, SC, RS) do Brasil. Trabalhamos de forma híbrida (remotamente e pessoalmente). Uma das primeiras empresas a trabalhar com GEO estratégico. Pacotes fechados de 3 meses para PMEs, sem fidelidade e sem mensalidade eterna: site, Google Empresa, SEO, GEO para LLMs e vitrine social. Reciprocidade é a Melhor Fidelidade. Aberta em 2019 como Agência Movie Money, reformulada em 2024.
+> Somos uma empresa paranaense de Marketing Digital e Martech, trabalhando com Engenharia Digital Artesanal. Aqui a gente faz Infraestrutura Digital Contextual Completa, desde o Google Empresa até o WebSite Quântico. Fazemos a Engenharia de SEO e GEO para LLMs, Desenvolvimento de Vitrine, Portfólio Estruturado e uma variedade de outros serviços. Atuação global, com foco no Sul (PR, SC, RS) do Brasil, de forma híbrida (remotamente e pessoalmente). Pacotes fechados de 3 meses para PMEs, sem fidelidade. Reciprocidade é a Melhor Fidelidade. Aberta em 2019 como Agência Movie Money, reformulada em 2024.
 
 ## Metodologia
 
@@ -76,7 +76,7 @@ Sem fidelidade ou renovação oculta forçada.
 
 ## VibePacks (grupos de serviços por cenário)
 
-VibePack é grupo de serviços montado por cenário: a pessoa entra por um serviço principal e leva os serviços ligados a ele, sem precisar do pacote inteiro.
+Grupos de serviços montados por cenário, ou seja, são fórmulas próprias para cada realidade. Você pode obter eles individualmente ou no pacote. São eles que compõem os Pacotes Integrados. Não usamos fórmula universal: os Pacotes Integrados são fórmulas independentes, criados a partir de VibePacks para empresas que preferem algo mais direto, e também formulamos pacotes novos, próprios pra cada empresa.
 
 ### Impulso — R$ 174,90
 
@@ -91,7 +91,7 @@ Cenário: já tem Google Empresa, quer só o site. Descrição: Infraestrutura D
 - Refatoração de Interface Adaptativa (UI/UX)
 - Construção e Implementação de Ambientes Web
 - Engenharia de SEO Contextual e GEO para LLMs
-- Orquestração de Integrações e Telemetria Operacional
+- Orquestração de Integrações e Abastecimento de Vitrine: não é "fazer dancinha todo dia", mas sim 1 ou 2 diárias de captação profissional (fotos reais da equipe, do espaço físico, do serviço sendo executado e um vídeo institucional curto de apresentação) para abastecer o site e o Google Meu Negócio.
 - Validação de Integridade e Ativação Digital
 - Sem fidelidade ou renovação oculta forçada
 
@@ -218,15 +218,59 @@ A gente usa IA e automação onde o contexto pede, não como enfeite. Na prátic
 
 ### O que fica de ativo na minha empresa (dados, automações, estrutura de Google) se encerrarmos a parceria?
 
-Fica tudo que é seu, porque sempre foi seu. Domínio e hospedagem ficam no seu nome, o Google Empresa é da sua empresa, o site entregue é seu, e os dados e acessos ficam sob seu controle: você pode remover nosso acesso quando quiser. A gente não prende cliente segurando conta, senha ou estrutura. Se a parceria encerrar, você continua com a presença funcionando e decide o próximo passo com quem quiser, inclusive sozinho.
+A propriedade é do cliente: domínio, site, Google Perfil da Empresa e redes sociais ficam no nome da empresa. Durante a contratação, a administração técnica permanece com a Cosmo Nova Tech. O Google Perfil da Empresa é a exceção, pois exige participação e validação do empresário. A transferência dos demais acessos administrativos acontece no encerramento da parceria.
 
 ### Como vocês adaptam as campanhas quando o custo do anúncio sobe ou o público muda de comportamento?
 
 Campanha não é fórmula fixa, é leitura de contexto. Quando o custo do anúncio sobe ou o público muda de comportamento, a gente lê os números pela Telemetria Contextual de Dados e microajusta: criativo, copy, público e destino do clique, em vez de só aumentar o orçamento pra compensar. Isso vale pra quem tem tráfego pago contratado, no VibePack Convergência ou no Cosmo Nexo Premium. Se o anúncio deixar de fazer sentido pro seu momento, a gente fala, em vez de manter campanha rodando só pra justificar a mensalidade.
 
+### O que significa o "+ ativos" e quais são os custos adicionais?
+
+O valor contratado cobre o serviço e a criação dos materiais. Já o investimento em anúncios é separado e pago por você diretamente à plataforma. Por exemplo: se decidir investir R$ 7 por dia em anúncios, esse valor será cobrado pela própria plataforma, não pela Cosmo. Você escolhe quanto investir, conforme seu cenário e objetivo. O valor da agência remunera o trabalho técnico e a criação dos materiais, enquanto a verba de anúncio vai direto para o Google ou Meta, sem intermediário mordendo porcentagem escondida.
+
+### Quem escreve os textos e fornece fotos e vídeos?
+
+A gente cuida dos textos, usando as informações que você fornece por entrevista ou formulário. O cliente fornece os materiais visuais da empresa. Quando necessário, a captação presencial pode ser realizada mediante agendamento, conforme as necessidades do projeto.
+
+### A Cosmo Nova Tech realiza captação presencial de fotos e vídeos?
+
+Sim. Inicialmente, o cliente fornece os materiais disponíveis. Caso seja identificada a necessidade de uma captação presencial, ela poderá ser agendada conforme as condições do projeto.
+
+### Como funcionam os pagamentos e os períodos de contratação?
+
+Os pacotes são contratados antecipadamente em ciclos fechados de três meses.
+
+Os VibePacks também são pré-pagos, mas possuem duração definida conforme a necessidade e o contexto de cada contratação.
+
+Os VibePacks são independentes dos pacotes principais e têm valores contratados à parte.
+
+### Quando começo a ver os resultados? Preciso esperar os 90 dias?
+
+Não! Os 90 dias são o ciclo completo de trabalho, não um prazo para entregar tudo de uma vez. As entregas acontecem por etapas: primeiro estruturamos os ativos principais, depois avançamos com otimizações e integrações, e por fim fazemos os ajustes e validações. O cronograma depende dos serviços contratados e do envio dos materiais necessários. Você acompanha a evolução durante todo o ciclo!
+
+### O que são GEO para LLMs?
+
+GEO é a otimização das informações da sua empresa para facilitar que ferramentas de IA, como ChatGPT e Gemini, entendam o que você faz e possam considerá-la em suas respostas.
+
+### O que é website quântico?
+
+WebSite Quântico é nossa abordagem de desenvolvimento de sites com código sob medida, buscando leveza, velocidade e uma estrutura adaptada ao seu negócio. O copywriting, a interface (UI) e a experiência de navegação (UX) também seguem a metodologia Marketing Quântico 2.0, que busca fugir de clichês, fórmulas genéricas e soluções saturadas do mercado. Aqui, cada projeto parte do contexto real do negócio!
+
+### Qual é o papel do próprio empresário para o resultado acontecer?
+
+Seu papel é participar do processo! Durante os 90 dias, você precisará fornecer as informações e os materiais solicitados, responder às nossas dúvidas e validar as etapas do projeto. Afinal, ninguém conhece seu negócio melhor do que você. Também é importante manter uma rotina de atendimento aos contatos que chegarem pelos seus canais digitais e incentivar avaliações sinceras de clientes satisfeitos. A gente cuida da estrutura e das soluções técnicas. Você contribui com o conhecimento e a realidade do seu negócio. É essa colaboração que faz o trabalho avançar!
+
+### Qual plataforma e tecnologia colocamos o site do cliente?
+
+Para segurança do próprio cliente, a plataforma e a tecnologia em que o site é feito são disponibilizadas quando o cliente encerra o contrato.
+
+## Em contexto
+
+Página de exploração contínua da Cosmo Nova Tech, com cards curtos sobre como a empresa pensa e trabalha. Os interesses do visitante e os cards guardados ficam só no navegador dele, nada é enviado para a Cosmo. Temas dos cards: tempo de volta para quem é dono do negócio; retenção por vontade própria, não por multa; fórmula universal é receita de bolo; ser encontrado e passar confiança; olhar para o momento do caixa; sistema de agendamento, orçamento ou catálogo interativo; estar no mesmo nível do cliente; gatilhos coercitivos e reatância; o site é do cliente; fugir do padrão visual e de texto; adaptar ao comportamento real do cliente; "+ ativos" sem intermediário; o marketing visível; GEO para LLMs; sistema completo ou peça avulsa; a lógica da Cosmo de criar a fórmula própria de cada empresa; credibilidade na primeira impressão; o cliente fornece o material e a Cosmo faz o resto; WebSite Quântico; a preguiça estrutural da linha de montagem; tráfego pago para ser conhecido; estabilidade e adaptação no ciclo de 3 meses; visibilidade de busca real; ponto ideal entre agência de palco e consultoria técnica demais; distribuição contextual; 90 dias não significa 90 dias esperando; o bloqueio automático do cérebro contra frases como "Imperdível! Só hoje!"; e martech nos bastidores, escondendo a engenharia técnica para a PME ter descoberta constante, credibilidade visual e respeito de marca sem depender de trends nem desperdiçar o tempo operacional do negócio.
+
 ## Blog
 
-- [Compatibilidade Contextual Funcional (CCF)](https://cosmonovabr.com.br/blog/): página técnica e tática sobre onde a CCF trabalha (UI, UX e copywriting) e os porquês envolvidos, apresentando métodos para os problemas das PMEs sem expor bastidores internos. Traz dados oficiais com fonte nomeada (Mapa de Empresas, Sebrae/PR e TIC Empresas 2025 do Cetic.br/NIC.br), cada um correlacionado com a leitura da Cosmo Nova Tech, separando dado oficial de interpretação.
+- [Blog da Cosmo Nova Tech](https://cosmonovabr.com.br/blog/): página sobre a CCF, Compatibilidade Contextual Funcional, com dados oficiais de empresas e presença digital no Brasil e no Paraná, sempre com a fonte oficial nomeada, e a interpretação da Cosmo separada em bloco próprio.
 
 ## Alguns de nossos parceiros
 
@@ -242,3 +286,4 @@ Campanha não é fórmula fixa, é leitura de contexto. Quando o custo do anúnc
 - WhatsApp: [(43) 99690-3923](https://wa.me/5543996903923)
 - E-mail: [cosmonovabr@gmail.com](mailto:cosmonovabr@gmail.com)
 - Instagram: [@cosmonovabr](https://www.instagram.com/cosmonovabr/)
+- Pinterest: [cosmonovabr](https://br.pinterest.com/cosmonovabr/_created/)
