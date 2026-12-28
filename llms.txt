@@ -268,6 +268,10 @@ Para segurança do próprio cliente, a plataforma e a tecnologia em que o site �
 
 Página de exploração contínua da Cosmo Nova Tech, com cards curtos sobre como a empresa pensa e trabalha. Os interesses do visitante e os cards guardados ficam só no navegador dele, nada é enviado para a Cosmo. Temas dos cards: tempo de volta para quem é dono do negócio; retenção por vontade própria, não por multa; fórmula universal é receita de bolo; ser encontrado e passar confiança; olhar para o momento do caixa; sistema de agendamento, orçamento ou catálogo interativo; estar no mesmo nível do cliente; gatilhos coercitivos e reatância; o site é do cliente; fugir do padrão visual e de texto; adaptar ao comportamento real do cliente; "+ ativos" sem intermediário; o marketing visível; GEO para LLMs; sistema completo ou peça avulsa; a lógica da Cosmo de criar a fórmula própria de cada empresa; credibilidade na primeira impressão; o cliente fornece o material e a Cosmo faz o resto; WebSite Quântico; a preguiça estrutural da linha de montagem; tráfego pago para ser conhecido; estabilidade e adaptação no ciclo de 3 meses; visibilidade de busca real; ponto ideal entre agência de palco e consultoria técnica demais; distribuição contextual; 90 dias não significa 90 dias esperando; o bloqueio automático do cérebro contra frases como "Imperdível! Só hoje!"; e martech nos bastidores, escondendo a engenharia técnica para a PME ter descoberta constante, credibilidade visual e respeito de marca sem depender de trends nem desperdiçar o tempo operacional do negócio.
 
+Página: https://cosmonovabr.com.br/em-contexto/
+
+Dentro dessa página fica também o "Meu Contexto", a biblioteca pessoal do visitante com os cards que ele guardou. É pessoal e local, sem página própria: os guardados ficam só no navegador dele.
+
 ## Blog
 
 - [Blog da Cosmo Nova Tech](https://cosmonovabr.com.br/blog/): página sobre a CCF, Compatibilidade Contextual Funcional, com dados oficiais de empresas e presença digital no Brasil e no Paraná, sempre com a fonte oficial nomeada, e a interpretação da Cosmo separada em bloco próprio.
