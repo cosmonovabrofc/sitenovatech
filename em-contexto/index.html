@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <!-- Base funcional em HTML; o JavaScript só aprimora. Esta marca
          permite ao CSS esconder gaveta/blog apenas quando há JS para abri-los. -->
-    <script>document.documentElement.classList.add("js");if(!location.hash)history.replaceState(null,"","#em-contexto-view");</script>
+    <script>document.documentElement.classList.add("js");(function(){var abrir=null;try{abrir=sessionStorage.getItem("cosmo-contexto-abrir");sessionStorage.removeItem("cosmo-contexto-abrir");}catch(e){}if(location.hash==="#meu-contexto-view")abrir="meu";window.__cosmoContextoAbrir=abrir==="meu"?"meu":"em";if(location.hash)history.replaceState(null,"",location.pathname+location.search);})();</script>
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/png" href="../assets/logomarca-cosmo-nova-tech-simbolo.png" />
     <link rel="preload" as="image" href="../assets/erick-lysander-foto.jpg" fetchpriority="high" />
@@ -5229,8 +5229,8 @@
           <a href="#destravar" data-scroll="#destravar" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Destravar Negócio</a>
           <a href="#pacotes" data-scroll="#pacotes" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Pacotes Integrados</a>
           <a href="#blog-view" data-open-blog class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Blog</a>
-          <a href="#em-contexto-view" data-open-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Em contexto</a>
-          <a href="#meu-contexto-view" data-open-meu-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Meu Contexto</a>
+          <a href="/em-contexto/" data-open-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Em contexto</a>
+          <a href="/em-contexto/" data-open-meu-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Meu Contexto</a>
           <a href="#contato" data-scroll="#contato" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">Contato</a>
         </nav>
 
@@ -9985,7 +9985,7 @@
           <div class="contexto-flow" data-meu-flow></div>
           <div class="meu-empty" data-meu-saved-empty hidden>
             <p data-meu-saved-empty-text>Nada guardado por aqui ainda.</p>
-            <a href="#em-contexto-view" class="meu-explore" data-meu-explore data-open-contexto>Explorar o Em contexto</a>
+            <a href="/em-contexto/" class="meu-explore" data-meu-explore data-open-contexto>Explorar o Em contexto</a>
           </div>
         </section>
       </main>
@@ -10051,7 +10051,7 @@
       </div>
 
       <nav class="faqchat-menu" id="faqchat-menu" aria-label="Me explica melhor">
-        <a class="faqchat-menu-btn" id="explain-context" href="#em-contexto-view" data-open-contexto data-explain-link>
+        <a class="faqchat-menu-btn" id="explain-context" href="/em-contexto/" data-open-contexto data-explain-link>
           <span id="explain-context-text">Contexto Geral</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
@@ -10145,8 +10145,8 @@
           <a href="#destravar" data-scroll="#destravar" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.unlock)}</a>
           <a href="#pacotes" data-scroll="#pacotes" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.packages)}</a>
           <a href="#blog-view" data-open-blog class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.blog)}</a>
-          <a href="#em-contexto-view" data-open-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.context)}</a>
-          <a href="#meu-contexto-view" data-open-meu-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.myContext)}</a>
+          <a href="/em-contexto/" data-open-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.context)}</a>
+          <a href="/em-contexto/" data-open-meu-contexto class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.myContext)}</a>
           <a href="#contato" data-scroll="#contato" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">${c(n.nav.contact)}</a>
         </nav>
 
@@ -13573,6 +13573,7 @@ if (cosmoApp && cosmoApp.children && cosmoApp.children.length) D(); else E();
         }
 
         function openView(root, trigger) {
+          if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
           closeBlogView();
           var other = root === view ? meuView : view;
           var switching = other.classList.contains("is-open");
@@ -13602,6 +13603,7 @@ if (cosmoApp && cosmoApp.children && cosmoApp.children.length) D(); else E();
         }
 
         function closeView(root, restore) {
+          if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
           if (!root.classList.contains("is-open")) return;
           setMenu(root, false);
           root.classList.remove("is-open");
@@ -13793,9 +13795,11 @@ if (cosmoApp && cosmoApp.children && cosmoApp.children.length) D(); else E();
         reorderTail();
         syncThemeAndLang();
 
-        // Chegou direto pelo link: abre a vista pedida.
-        if (window.location.hash === "#em-contexto-view") openView(view, null);
-        if (window.location.hash === "#meu-contexto-view") openView(meuView, null);
+        // Página /em-contexto/: abre direto, sem âncora no endereço.
+        // A intenção de abrir no Meu Contexto vem de sessionStorage
+        // (lida e limpa no script do topo); hash herdado também é limpo lá.
+        if (window.__cosmoContextoAbrir === "meu") openView(meuView, null);
+        else openView(view, null);
       })();
     </script>
     <script>
